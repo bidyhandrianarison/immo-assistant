@@ -1,0 +1,14 @@
+{
+  "nom": "Appartement Bleu Azur",
+  "checkin": "à partir de 15h",
+  "checkout": "avant 11h",
+  "wifi": {
+    "nom": "BleuAzur-Wifi",
+    "mdp": "azur2024"
+  },
+  "equipements": ["TV", "cuisine équipée", "lave-linge", "climatisation"],
+  "conseils_locaux": {
+    "resto": "Bistrot du Port, à 3 minutes à pied",
+    "pharmacie": "Pharmacie Centrale, 200m"
+  }
+}
